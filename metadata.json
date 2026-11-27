@@ -1,0 +1,6 @@
+{
+  "name": "Write Buddy",
+  "description": "Write Buddy guides Korean middle school students through five writing steps, gives one small hint at a time, and lets students revise their own writing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
